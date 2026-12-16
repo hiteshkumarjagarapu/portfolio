@@ -13,7 +13,7 @@ import {
   FaProjectDiagram,
   FaSearch
 } from 'react-icons/fa';
-import { SiFastapi, SiRedis, SiPostman } from 'react-icons/si';
+import { SiFastapi, SiRedis } from 'react-icons/si';
 
 import 'aos/dist/aos.css';
 import AOS from 'aos';
@@ -32,8 +32,7 @@ const backendSkills = [
   { name: 'MySQL', level: 70, icon: <FaDatabase color="#00758F" /> },
   { name: 'Redis', level: 70, icon: <SiRedis color="#DC382D" /> },
   { name: 'Docker', level: 70, icon: <FaDocker color="#2496ED" /> },
-  { name: 'Git & GitHub', level: 88, icon: <FaGitAlt color="#f1502f" /> },
-  { name: 'Postman', level: 75, icon: <SiPostman color="#FF6C37" /> }
+  { name: 'Git & GitHub', level: 88, icon: <FaGitAlt color="#f1502f" /> }
 ];
 
 const aiSkills = [
