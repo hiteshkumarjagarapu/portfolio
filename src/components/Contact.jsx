@@ -74,10 +74,10 @@
                                                 >
                                                 <p className="fs-5 text-white-50 mb-2">📧 <strong>Email:</strong></p>
                                                 <a
-                                                                href="mailto:jhkhithu666@gmail.com"
+                                                                href="mailto:jagarapuhiteshkumar@gmail.com"
                                                                 className="text-info        fw-bold text-decoration-none "
                                                 >
-                                                                jhkhithu666@gmail.com
+                                                                jagarapuhiteshkumar@gmail.com
                                                 </a>
                                                 </div>
        
@@ -230,10 +230,10 @@ export default function Contact() {
             📧 <strong>Email:</strong>
           </p>
           <a
-            href="mailto:jhkhithu666@gmail.com"
+            href="mailto:jagarapuhiteshkumar@gmail.com"
             className="text-info fw-bold text-decoration-none"
           >
-            jhkhithu666@gmail.com
+            jagarapuhiteshkumar@gmail.com
           </a>
         </div>
 
@@ -258,7 +258,7 @@ export default function Contact() {
             rel="noopener noreferrer"
             className="text-info fw-bold text-decoration-none"
           >
-            linkedin.com/in/hiteshkumar
+            linkedin.com/in/contacthiteshkumar
           </a>
         </div>
 
@@ -283,7 +283,7 @@ export default function Contact() {
             rel="noopener noreferrer"
             className="text-info fw-bold text-decoration-none"
           >
-            github.com/hiteshkumar
+            github.com/hiteshkumarjagarapu
           </a>
         </div>
       </div>

@@ -22,10 +22,13 @@ export default function About() {
                               <div className="col-md-8">
                                     <h2>About <span style={{color:'#0BC1C4'}}>Me</span></h2>
                                     <br/>
-                                    <h4>Full Stack developer!</h4>
+                                    <h4>AI Engineer | GenAI &amp; RAG Developer | Python Full Stack</h4>
                                     <br/>
                                     <p>
-                                          I'm Hitesh Kumar, a Full Stack Developer passionate about building fast, scalable, and user-friendly web applications. I specialize in React for the frontend and FastAPI for the backend, with growing experience in deploying cloud-native solutions as I continue learning AWS. I'm also currently exploring AI technologies — from integrating smart APIs to understanding how machine learning can enhance real-world applications. Whether it's automating workflows or experimenting with intelligent tools, I love turning ideas into impactful digital solutions.
+                                          I'm Hitesh Kumar, an AI Engineer at Sonata Software building production RAG pipelines with FAISS, BM25 hybrid search, CrossEncoder re-ranking, LangChain and AWS Bedrock. I design agentic AI workflows with LangGraph (ReAct), function calling and streaming LLM responses, and I build the FastAPI backends and React frontends around them. AWS Certified AI Practitioner.
+                                    </p>
+                                    <p>
+                                          At Sonata I architected a production RAG pipeline from scratch, designed and optimized 20+ FastAPI endpoints (about 25% faster responses with async patterns and query optimization), and built role-based escalation with AI-generated summaries, JWT auth and rate limiting.
                                     </p>
                               </div>
                         </div>

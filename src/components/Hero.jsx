@@ -94,21 +94,21 @@ export default function Hero() {
           <div className="col-12 col-md-6 text-center text-md-start mb-4 mb-md-0" data-aos="zoom-in">
             <h5 className="text-light">Hello I'm </h5>
             <h3 className="fw-bold text-light">Hitesh Kumar Jagarapu</h3>
-            <h5 className="text-light mt-2">a <span style={{ color: '#0BC1C4' }}>Software Developer</span></h5>
+            <h5 className="text-light mt-2">an <span style={{ color: '#0BC1C4' }}>AI Engineer</span></h5>
             <h6 className="text-white mt-4">
-              Turning ideas into clean code and powerful web experiences.
+              Production RAG pipelines &amp; agentic AI workflows | Python full-stack development
             </h6>
 
            {/* Social Icons (Bootstrap icons row) */}
 <div className="d-flex justify-content-center justify-content-md-start gap-3 mt-3">
-  <a href="https://github.com" target="_blank" rel="noopener noreferrer" className="text-light fs-4">
+  <a href="https://github.com/hiteshkumarjagarapu" target="_blank" rel="noopener noreferrer" className="text-light fs-4">
     <i className="bi bi-github"></i>
   </a>
-  <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="text-light fs-4">
+  <a href="https://www.linkedin.com/in/contacthiteshkumar" target="_blank" rel="noopener noreferrer" className="text-light fs-4">
     <i className="bi bi-linkedin"></i>
   </a>
-  <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" className="text-light fs-4">
-    <i className="bi bi-twitter"></i>
+  <a href="mailto:jagarapuhiteshkumar@gmail.com" className="text-light fs-4">
+    <i className="bi bi-envelope"></i>
   </a>
 </div>
 
