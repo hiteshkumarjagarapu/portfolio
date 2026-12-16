@@ -221,7 +221,7 @@ export default function Contact() {
           data-aos-delay="50"
           style={{
             padding: '1rem',
-            borderRadius: '50px',
+            borderRadius: '30px',
             boxShadow: '0 2px 5px #00ffff',
             backgroundColor: 'transparent',
           }}
@@ -232,6 +232,7 @@ export default function Contact() {
           <a
             href="mailto:jagarapuhiteshkumar@gmail.com"
             className="text-info fw-bold text-decoration-none"
+            style={{ overflowWrap: 'anywhere', fontSize: '0.95rem' }}
           >
             jagarapuhiteshkumar@gmail.com
           </a>
@@ -244,7 +245,7 @@ export default function Contact() {
           data-aos-delay="50"
           style={{
             padding: '1rem',
-            borderRadius: '50px',
+            borderRadius: '30px',
             boxShadow: '0 2px 5px #00ffff',
             backgroundColor: 'transparent',
           }}
@@ -257,8 +258,9 @@ export default function Contact() {
             target="_blank"
             rel="noopener noreferrer"
             className="text-info fw-bold text-decoration-none"
+            style={{ overflowWrap: 'anywhere', fontSize: '0.95rem' }}
           >
-            linkedin.com/in/contacthiteshkumar
+            contacthiteshkumar
           </a>
         </div>
 
@@ -269,7 +271,7 @@ export default function Contact() {
           data-aos-delay="50"
           style={{
             padding: '1rem',
-            borderRadius: '50px',
+            borderRadius: '30px',
             boxShadow: '0 2px 5px #00ffff',
             backgroundColor: 'transparent',
           }}
@@ -282,8 +284,9 @@ export default function Contact() {
             target="_blank"
             rel="noopener noreferrer"
             className="text-info fw-bold text-decoration-none"
+            style={{ overflowWrap: 'anywhere', fontSize: '0.95rem' }}
           >
-            github.com/hiteshkumarjagarapu
+            hiteshkumarjagarapu
           </a>
         </div>
       </div>
