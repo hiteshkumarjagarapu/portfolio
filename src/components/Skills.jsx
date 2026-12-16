@@ -39,7 +39,7 @@ const aiSkills = [
   { name: 'LangChain & LangGraph', level: 78, icon: <FaProjectDiagram color="#0BC1C4" /> },
   { name: 'Agentic AI (ReAct)', level: 75, icon: <FaRobot color="#0BC1C4" /> },
   { name: 'RAG & Hybrid Search', level: 85, icon: <FaSearch color="#0BC1C4" /> },
-  { name: 'FAISS, ChromaDB, Pinecone', level: 75, icon: <FaDatabase color="#0BC1C4" /> }
+  { name: 'Vector DB', level: 75, icon: <FaDatabase color="#0BC1C4" /> }
 ];
 
 const certifications = [
