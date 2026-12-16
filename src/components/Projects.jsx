@@ -19,36 +19,6 @@ const projects = [
     desc: 'Cloud-native RAG using AWS Bedrock (Claude Haiku) with Amazon Titan Embeddings V2 and Pinecone serverless. Hybrid retrieval (Pinecone + BM25 with RRF) and streamed responses.',
     link: 'https://github.com/hiteshkumarjagarapu/bedrock-ai-bot',
     cta: 'View on GitHub'
-  },
-  {
-    title: 'Jobby App',
-    tech: 'React, Bootstrap, CSS, JavaScript',
-    desc: 'A comprehensive job search application built with React.',
-    link: 'https://hiteshjobby.ccbp.tech/'
-  },
-  {
-    title: 'Portfolio',
-    tech: 'React, Vite, CSS, Bootstrap, React Icons, AOS Animations',
-    desc: 'This personal portfolio, showcasing skills, certifications and projects.',
-    link: 'https://hiteshkumarjportfolio.netlify.app/'
-  },
-  {
-    title: 'To-Do App',
-    tech: 'JavaScript, CSS, Responsive layout, Bootstrap',
-    desc: 'A task management app designed to make life easier.',
-    link: 'https://hiteshtodo.ccbp.tech/'
-  },
-  {
-    title: 'BMI Calculator',
-    tech: 'JavaScript, CSS, Bootstrap, Local storage',
-    desc: 'A BMI calculator built with JavaScript and Bootstrap.',
-    link: 'https://hiteshbmi.ccbp.tech/'
-  },
-  {
-    title: 'Emoji Game',
-    tech: 'JavaScript, Bootstrap, CSS',
-    desc: 'An interactive emoji game built with JavaScript and Bootstrap.',
-    link: 'https://hiteshemoji.ccbp.tech/'
   }
 ];
 
