@@ -23,7 +23,6 @@ import 'aos/dist/aos.css';
 import AOS from 'aos';
 import { useEffect } from 'react';
 
-// Items with a "level" show a progress bar; items without one show just the name.
 const frontendSkills = [
   { name: 'HTML', level: 90, icon: <FaHtml5 color="#e34c26" /> },
   { name: 'JavaScript', level: 85, icon: <FaJsSquare color="#f0db4f" /> },
@@ -32,22 +31,22 @@ const frontendSkills = [
 ];
 
 const backendSkills = [
-  { name: 'Python', icon: <FaPython color="#3776AB" /> },
+  { name: 'Python', level: 85, icon: <FaPython color="#3776AB" /> },
   { name: 'FastAPI', level: 82, icon: <SiFastapi color="#009688" /> },
   { name: 'MySQL', level: 70, icon: <FaDatabase color="#00758F" /> },
-  { name: 'Redis', icon: <SiRedis color="#DC382D" /> },
-  { name: 'Docker', icon: <FaDocker color="#2496ED" /> },
-  { name: 'Git & GitHub', icon: <FaGitAlt color="#f1502f" /> },
-  { name: 'Postman', icon: <SiPostman color="#FF6C37" /> }
+  { name: 'Redis', level: 70, icon: <SiRedis color="#DC382D" /> },
+  { name: 'Docker', level: 70, icon: <FaDocker color="#2496ED" /> },
+  { name: 'Git & GitHub', level: 88, icon: <FaGitAlt color="#f1502f" /> },
+  { name: 'Postman', level: 75, icon: <SiPostman color="#FF6C37" /> }
 ];
 
 const aiSkills = [
-  { name: 'LangChain & LangGraph', icon: <FaProjectDiagram color="#0BC1C4" /> },
-  { name: 'Agentic AI (ReAct)', icon: <FaRobot color="#0BC1C4" /> },
-  { name: 'AWS Bedrock', icon: <FaAws color="#FF9900" /> },
-  { name: 'RAG & Hybrid Search', icon: <FaSearch color="#0BC1C4" /> },
-  { name: 'FAISS, ChromaDB, Pinecone', icon: <FaDatabase color="#0BC1C4" /> },
-  { name: 'SSE Streaming', icon: <FaStream color="#0BC1C4" /> }
+  { name: 'LangChain & LangGraph', level: 78, icon: <FaProjectDiagram color="#0BC1C4" /> },
+  { name: 'Agentic AI (ReAct)', level: 75, icon: <FaRobot color="#0BC1C4" /> },
+  { name: 'AWS Bedrock', level: 70, icon: <FaAws color="#FF9900" /> },
+  { name: 'RAG & Hybrid Search', level: 85, icon: <FaSearch color="#0BC1C4" /> },
+  { name: 'FAISS, ChromaDB, Pinecone', level: 75, icon: <FaDatabase color="#0BC1C4" /> },
+  { name: 'SSE Streaming', level: 70, icon: <FaStream color="#0BC1C4" /> }
 ];
 
 const certifications = [
