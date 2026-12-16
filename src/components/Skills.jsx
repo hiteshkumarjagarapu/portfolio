@@ -15,9 +15,6 @@ import {
   FaStream
 } from 'react-icons/fa';
 import { SiFastapi, SiRedis, SiPostman } from 'react-icons/si';
-import pythonpic from '../assets/Python.png';
-import reactpic from '../assets/react.png';
-import sqlitepic from '../assets/sqlite.jpg';
 
 import 'aos/dist/aos.css';
 import AOS from 'aos';
@@ -59,21 +56,6 @@ const certifications = [
     name: 'AWS Certified Developer - Associate',
     note: 'Amazon Web Services',
     icon: <FaAws color="#FF9900" size={40} />
-  },
-  {
-    name: 'Python Programming',
-    link: 'https://certificates.ccbp.in/intensive/programming-foundations?id=WNRFFAPVQG',
-    image: pythonpic
-  },
-  {
-    name: 'React JS',
-    link: 'https://certificates.ccbp.in/intensive/react-js?id=QTWSDILTEZ',
-    image: reactpic
-  },
-  {
-    name: 'SQLite',
-    link: 'https://certificates.ccbp.in/intensive/introduction-to-databases?id=RIKBNBOOHE',
-    image: sqlitepic
   }
 ];
 
