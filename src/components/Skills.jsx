@@ -11,8 +11,7 @@ import {
   FaGitAlt,
   FaRobot,
   FaProjectDiagram,
-  FaSearch,
-  FaStream
+  FaSearch
 } from 'react-icons/fa';
 import { SiFastapi, SiRedis, SiPostman } from 'react-icons/si';
 
@@ -40,10 +39,8 @@ const backendSkills = [
 const aiSkills = [
   { name: 'LangChain & LangGraph', level: 78, icon: <FaProjectDiagram color="#0BC1C4" /> },
   { name: 'Agentic AI (ReAct)', level: 75, icon: <FaRobot color="#0BC1C4" /> },
-  { name: 'AWS Bedrock', level: 70, icon: <FaAws color="#FF9900" /> },
   { name: 'RAG & Hybrid Search', level: 85, icon: <FaSearch color="#0BC1C4" /> },
-  { name: 'FAISS, ChromaDB, Pinecone', level: 75, icon: <FaDatabase color="#0BC1C4" /> },
-  { name: 'SSE Streaming', level: 70, icon: <FaStream color="#0BC1C4" /> }
+  { name: 'FAISS, ChromaDB, Pinecone', level: 75, icon: <FaDatabase color="#0BC1C4" /> }
 ];
 
 const certifications = [
